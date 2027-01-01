@@ -1,7 +1,7 @@
-# Campo Beto: descargas
+# Tambo La Guaria: descargas
 
-Acá está la app **Campo Beto** para Android, lista para instalar.
+La app **Tambo La Guaria** (Quesería Vaz Ferreira) para Android y la extensión para Claude en la computadora.
 
-**Para instalar:** abrí la última versión en *Releases*, tocá `CampoBeto.apk`, y cuando termine de bajar, tocá *Abrir*. Si el teléfono pregunta, permití "instalar apps de origen desconocido" para el navegador.
+**Instrucciones y botones para bajar todo:** https://theeshook.github.io/campo-beto-descargas/
 
-Este repositorio tiene sólo el archivo para instalar; el código de la app no está acá.
+Este repositorio tiene sólo los archivos para instalar: no hay datos del campo ni contraseñas. El código de la app no está acá.
